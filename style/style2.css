@@ -1,0 +1,177 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    overflow-x: hidden;
+    background: rgb(138, 138, 138);
+}
+.logo3{
+    display: flex;
+    justify-content: right;
+    margin-right: 9vh;
+}
+.next{
+    display: flex;
+    justify-content: center;
+    margin: 3vh;
+}
+.next2{
+    background-color: rgb(97, 97, 97);
+    border-radius: 10px;
+}
+.button{
+    margin: 2vh;
+    font-size: 2.3vh;
+    padding: 0.5vh;
+    border-radius: 10px;
+    background-color: chocolate;
+}
+.button:hover{
+    background-color: darkorange;
+    box-shadow: 0 0 20px yellowgreen;
+    border: yellow;
+    transition: 0.2s;
+}
+.navbar{
+    position: 20px 5px;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1vh;
+    z-index: 999;
+    
+    background-color: rgb(0, 25, 48);
+    text-decoration: none;   
+}
+
+.navbar .menu li{
+    list-style: none;
+    display: inline-block;
+
+}
+.navbar .logo {
+    cursor: pointer;
+}
+.navbar .menu li a{
+    display: block;
+    margin-left: 30px;
+    margin-right: 10px;
+    color: rgb(255, 255, 255);
+  
+    text-decoration: none;
+    font-size: 4vh;
+    font-weight: bold;
+   
+   
+  
+}
+
+#recherche{
+    font-size: 3vh;
+}
+.navbar .menu li a:hover{
+  
+   
+    border-bottom: red 6px solid;
+    
+  
+    transition: 0.2s;
+}
+p{
+    color: white;
+    font-size: 3vh;
+    margin-left: 20vh;
+
+    margin: 10vh;
+}
+h2{
+    margin-left: 10vh;
+    font-size: 3vh;
+    color: chartreuse;
+}
+.contour{
+    margin-right: 20px;
+    background-color: rgb(8, 22, 102);
+    padding: 1.5vh;
+    padding-left: 14vh;
+    padding-right: 4vh;
+    border-radius: 20px;
+    margin-right: 4vh;
+}
+.sectionproduit{
+    padding: 90px 5%;
+}
+.produit{
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+}
+.produit .carte{
+    width: 300px;
+    padding-top: 4vh;
+    background: rgb(255, 255, 255);
+    box-shadow: 0 10px 30px rgba(0 ,0 , 0, 0.3);
+    border-radius: 10px;
+    margin-bottom: 4vh;
+}
+.produit .carte img{
+    height: 250px;
+    width: 100%;
+}
+.produit .carte .desc{
+    padding: 5px 20px;
+    opacity: 0.8;
+}
+.produit .carte .titre{
+    font-weight: 900;
+    font-size: 20px;
+    color: black;
+    padding: 0 20px;
+
+}
+.produit .carte .box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    align-items: center;
+}
+.produit .carte .prix{
+    color: red;
+    font-size: 20px;
+    font-weight: bold;
+}
+.produit .carte .achat{
+    font-size: 13px;
+    font-weight: 900;
+    color: red;
+    padding: 10px 18px;
+    border-radius: 5px;
+
+}
+.produit .carte .box .achat:hover{
+    cursor: pointer;
+    background: black;
+    color: white;
+}
+.bas{
+    padding: 30px;
+    background-color: rgb(46, 46, 51);
+}
+.footer{
+   display: flex;
+   justify-content: center;
+    
+}
+p{
+    color: black;
+    font-size: 3vh;
+    margin-left: 40vh;
+    margin: 5vh;
+}
